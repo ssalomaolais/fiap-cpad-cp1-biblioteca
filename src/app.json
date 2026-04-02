@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Cantina FIAP",
+    "slug": "cantina-fiap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
